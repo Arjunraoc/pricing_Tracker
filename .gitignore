@@ -1,0 +1,9 @@
+.coverage
+coverage.xml
+coverage.json
+htmlcov/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+.venv/
+expenses.db
