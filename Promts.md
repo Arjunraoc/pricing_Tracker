@@ -48,11 +48,14 @@ This file records the prompts and review decisions for the Assignment3 work.
   change; pricing remains independent.
 - “Full test coverage” is not claimed. `COVERAGE.md` reports measured line and
   branch coverage and explains any remaining branches.
-- The Assignment3 folder has no Git metadata or remote, and the GitHub
-  repository could not be identified from the local account label. Git branch,
-  commit, push, and PR commands are in the README. A reviewed PR body is
-  prepared in `.github/PULL_REQUEST_TEMPLATE.md`; it does not assert a PR was
-  opened.
+- The Assignment3 source folder has no Git metadata. The project was published
+  to the personal repository `Arjunraoc/pricing_Tracker`; PR #1, "Add
+  Assignment3 tests and documentation," was merged into `main` as merge commit
+  `9625b37`.
+- PR #1 was merged without a description. Its description was updated after the
+  merge with the fact-checked summary, measured validation, limitations, and
+  pending peer-walkthrough status. No independent review or CI check runs were
+  recorded on the PR.
 - `README_PEER_REVIEW.md` is pending. Local quickstart execution is not peer
   verification; another participant must record their run and any corrections
   before that requirement can be claimed as complete.
